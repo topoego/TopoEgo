@@ -27,12 +27,12 @@ Results and videos are on the [project page](https://topoego.github.io).
 
 ## TODO
 
-The code and the benchmark will be released here.
+The benchmark and the code will be released here.
 
 - [x] Paper on arXiv
 - [x] Project page
-- [ ] Topo-4DGS code for training, rendering and evaluation
 - [ ] TopoEgo benchmark with annotations and the scripts that rebuild each clip from the official EPIC-KITCHENS and Ego4D releases
+- [ ] Topo-4DGS code for training and rendering
 
 ## Citation
 
