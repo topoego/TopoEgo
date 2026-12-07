@@ -11,6 +11,7 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.16012-b31b1b.svg)](https://arxiv.org/abs/2611.16012)
 [![Project Page](https://img.shields.io/badge/Project-Page-blue.svg)](https://topoego.github.io)
+[![Benchmark](https://img.shields.io/badge/Benchmark-Hugging%20Face-yellow.svg)](https://huggingface.co/datasets/LeonardoVanni/TopoEgo-Benchmark)
 
 ![Topo-4DGS reconstructs an object through a topological change](https://topoego.github.io/static/images/teaser.png)
 
@@ -25,13 +26,17 @@ This project studies the problem in monocular egocentric video.
 
 Results and videos are on the [project page](https://topoego.github.io).
 
+## Benchmark
+
+The TopoEgo benchmark is on [Hugging Face](https://huggingface.co/datasets/LeonardoVanni/TopoEgo-Benchmark). It holds the annotations, masks and camera poses of the 24 clips, and a script that rebuilds the frames from the official EPIC-KITCHENS and Ego4D videos.
+
 ## TODO
 
-The benchmark and the code will be released here.
+The code will be released here.
 
 - [x] Paper on arXiv
 - [x] Project page
-- [ ] TopoEgo benchmark with annotations and the scripts that rebuild each clip from the official EPIC-KITCHENS and Ego4D releases
+- [x] [TopoEgo benchmark](https://huggingface.co/datasets/LeonardoVanni/TopoEgo-Benchmark) with annotations and the script that rebuilds each clip from the official EPIC-KITCHENS and Ego4D releases
 - [ ] Topo-4DGS code for training and rendering
 
 ## Citation
